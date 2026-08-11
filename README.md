@@ -1,4 +1,6 @@
 # SAPS Crime Analytics Dashboard
+<img width="2752" height="1536" alt="PowerBI_Dashboard_Mockup" src="https://github.com/user-attachments/assets/3fd4248e-ce88-44a3-b0f0-c6b7643b9fac" />
+
 
 A South African crime analytics project built with Microsoft SQL Server and Power BI. The goal of this project is to turn crime statistics into an interactive dashboard that makes it easier to identify crime patterns, compare provinces, analyse hotspots, and understand changes over time.
 
