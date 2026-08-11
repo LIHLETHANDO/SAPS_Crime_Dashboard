@@ -1,4 +1,7 @@
 # SAPS Crime Analytics Dashboard Package
+<img width="2752" height="1536" alt="SAPS_Crime_Dashboard_Infographic" src="https://github.com/user-attachments/assets/bf483f2f-3f04-4c89-a2d1-951fe970aeb4" />
+![Uploading PowerBI_Dashboard_Mockup.png…]()
+
 
 ## What's Included
 
