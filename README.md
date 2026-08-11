@@ -280,3 +280,4 @@ The dashboard should be used to explore patterns in the supplied dataset rather 
 This project is provided for educational and portfolio demonstration purposes.
 
 Please verify all crime statistics against the original SAPS publications before using them for academic research, journalism, policy decisions, or other official purposes.
+ ## Lihlethando Funde
